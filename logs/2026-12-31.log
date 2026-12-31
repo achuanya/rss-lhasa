@@ -39,3 +39,4 @@
 [2026-12-31 07:31:52] ✘ 有 2 条订阅头像无法访问, 已使用默认头像:
 [2026-12-31 07:31:52] - https://skywind.me/blog/feed
 [2026-12-31 07:31:52] - https://laike9m.com/blog/rss/
+[2026-12-31 15:51:20] [WARN] 加载头像映射失败: failed to fetch avatar map, status code: 525
